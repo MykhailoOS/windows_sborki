@@ -1,0 +1,9 @@
+{
+  "nav": {
+    "search_placeholder": "Search the catalog",
+    "login": "Sign in"
+  },
+  "comments": {
+    "submitted": "Comment submitted"
+  }
+}

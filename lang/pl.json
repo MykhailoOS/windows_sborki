@@ -1,0 +1,9 @@
+{
+  "nav": {
+    "search_placeholder": "Szukaj w katalogu",
+    "login": "Zaloguj się"
+  },
+  "comments": {
+    "submitted": "Komentarz wysłany"
+  }
+}

@@ -1,0 +1,16 @@
+/vendor/
+/vendor
+/node_modules/
+/.env
+/.env.local
+/.idea/
+/.vscode/
+.phpunit.result.cache
+/storage/files/*
+!/storage/files/.gitkeep
+/public/uploads_public/*
+!/public/uploads_public/.gitkeep
+/public/assets/img/generated/
+/public/assets/img/generated/*
+.DS_Store
+/thumbs.db

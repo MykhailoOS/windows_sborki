@@ -1,0 +1,9 @@
+{
+  "nav": {
+    "search_placeholder": "Поиск по каталогу",
+    "login": "Войти"
+  },
+  "comments": {
+    "submitted": "Комментарий отправлен"
+  }
+}
